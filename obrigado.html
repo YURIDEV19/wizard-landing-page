@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Obrigado! — Wizard Manaus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+    color: white;
+    padding: 2rem;
+  }
+  .thanks {
+    max-width: 560px;
+    text-align: center;
+  }
+  .thanks__check {
+    width: 80px;
+    height: 80px;
+    background: var(--red);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 2rem;
+    animation: pop 0.6s var(--ease-out);
+  }
+  .thanks__check svg { color: white; }
+  .thanks h1 {
+    color: white;
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 1rem;
+    font-weight: 800;
+  }
+  .thanks p {
+    font-size: 1.125rem;
+    color: rgba(251, 245, 242, 0.85);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+  }
+  .thanks strong { color: var(--red); }
+  @keyframes pop {
+    0% { transform: scale(0); opacity: 0; }
+    70% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+</style>
+
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1126211224836688');
+fbq('track', 'PageView');
+fbq('track', 'CompleteRegistration');
+</script>
+</head>
+<body>
+
+<div class="thanks">
+  <div class="thanks__check">
+    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+      <path d="M10 20l7 7 13-13" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <h1>Recebemos seu cadastro!</h1>
+  <p>
+    Em até <strong>2 horas úteis</strong>, um consultor entra em contato no WhatsApp pra agendar a aula experimental do seu filho.
+  </p>
+  <p>
+    Enquanto isso, você pode nos seguir no Instagram pra ver o dia a dia da escola.
+  </p>
+  <a href="index.html" class="btn btn--inverse">Voltar ao site</a>
+</div>
+
+</body>
+</html>

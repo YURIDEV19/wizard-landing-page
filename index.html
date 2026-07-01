@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Wizard Manaus — Aula experimental gratuita. Inglês que prepara seu filho para o mundo. Metodologia Pearson. Aulas presenciais em Manaus.">
+  <meta name="theme-color" content="#021167">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wizard Manaus — Aula Experimental Gratuita">
+  <meta property="og:description"
+    content="Inglês que prepara seu filho para o mundo. Metodologia Pearson, presente em mais de 70 países.">
+  <meta property="og:locale" content="pt_BR">
+
+  <title>Wizard Manaus — Aula experimental gratuita | Inglês para crianças e adolescentes</title>
+
+  <!-- Preconnect para fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- ============================================================
+     META PIXEL — substituir SEU_PIXEL_ID pelo ID real
+     ============================================================ -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1126211224836688'); // <-- TROCAR
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+      src="https://www.facebook.com/tr?id=1126211224836688&ev=PageView&noscript=1" /></noscript>
+</head>
+
+<body>
+
+  <!-- ============================================================
+     HEADER
+     ============================================================ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#topo" class="header__logo" aria-label="Wizard Manaus — voltar ao topo">
+        <span class="logo-text">WIZARD</span>
+        <span class="logo-mark">MANAUS</span>
+      </a>
+      <nav class="header__nav" aria-label="Menu principal">
+        <a href="#metodologia">Metodologia</a>
+        <a href="#para-quem">Para quem</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <a href="#cadastro" class="btn btn--primary header__cta">Aula gratuita</a>
+    </div>
+  </header>
+
+  <!-- ============================================================
+     SEÇÃO 1 — HERO
+     ============================================================ -->
+  <section id="topo" class="hero">
+    <div class="hero__bg-decoration" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Matrículas abertas para 2026
+        </div>
+        <h1 class="hero__title">
+          Inglês que seu filho<br>
+          <span class="hero__title-accent">leva pra vida.</span>
+        </h1>
+        <p class="hero__subtitle">
+          Metodologia Pearson, líder global em educação. Aulas presenciais em Manaus.
+          Aula experimental gratuita, sem compromisso.
+        </p>
+        <div class="hero__cta-group">
+          <a href="#cadastro" class="btn btn--primary btn--large" data-track="hero_cta">
+            Quero a aula gratuita
+            <svg class="btn__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M4 10h12m0 0l-5-5m5 5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#metodologia" class="btn btn--ghost">Ver metodologia</a>
+        </div>
+        <div class="hero__trust">
+          <div class="hero__trust-item">
+            <strong>30+</strong>
+            <span>anos no Brasil</span>
+          </div>
+          <div class="hero__trust-divider" aria-hidden="true"></div>
+          <div class="hero__trust-item">
+            <strong>70+</strong>
+            <span>países Pearson</span>
+          </div>
+          <div class="hero__trust-divider" aria-hidden="true"></div>
+          <div class="hero__trust-item">
+            <strong>100%</strong>
+            <span>aulas presenciais</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <!-- PLACEHOLDER PARA FOTO REAL: substituir pelo arquivo /assets/img/hero-aluno.jpg
+           Recomendado: foto vertical de aluno real em sala de aula, 800x1000px, máx 200kb -->
+        <div class="hero__photo-placeholder">
+          <div class="hero__photo-card">
+            <div class="hero__photo-shape"></div>
+            <span class="hero__photo-label">Sua foto aqui<br><small>aluno real em aula</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SEÇÃO 2 — PROVA SOCIAL
+     ============================================================ -->
+  <section class="social-proof">
+    <div class="container">
+      <p class="social-proof__lead">Mais de <strong>milhares</strong> de famílias em Manaus confiam na Wizard há mais de
+        três décadas.</p>
+      <div class="social-proof__grid">
+        <div class="proof-card">
+          <div class="proof-card__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path
+                d="M16 4l3.708 7.512 8.292 1.205-6 5.85 1.416 8.265L16 22.93l-7.416 3.902L10 18.567l-6-5.85 8.292-1.205L16 4z"
+                stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <strong>Pearson</strong>
+          <span>maior empresa educacional do mundo</span>
+        </div>
+        <div class="proof-card">
+          <div class="proof-card__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M6 16l4 4 12-12M6 24l4 4 12-12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <strong>Certificação internacional</strong>
+          <span>seu filho sai com diploma reconhecido globalmente</span>
+        </div>
+        <div class="proof-card">
+          <div class="proof-card__icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M4 28V12l12-8 12 8v16M12 28v-8h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <strong>Estrutura local</strong>
+          <span>professores formados, atendimento em Manaus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SEÇÃO 3 — PARA QUEM É
+     ============================================================ -->
+  <section id="para-quem" class="audience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__eyebrow">Para todas as idades</span>
+        <h2 class="section-header__title">Um curso<br>para cada fase.</h2>
+        <p class="section-header__subtitle">
+          Cada faixa etária aprende de um jeito diferente — e a Wizard tem um programa específico pra cada uma.
+        </p>
+      </div>
+      <div class="audience__grid">
+        <article class="audience-card audience-card--featured">
+          <div class="audience-card__age">6-8</div>
+          <h3 class="audience-card__title">Kids</h3>
+          <p class="audience-card__description">
+            Aprendizado lúdico através de jogos, músicas e atividades em grupo. Foco em pronúncia, vocabulário e
+            confiança pra falar.
+          </p>
+          <ul class="audience-card__features">
+            <li>2 aulas semanais</li>
+            <li>Material físico </li>
+            <li>Turmas pequenas</li>
+          </ul>
+        </article>
+        <article class="audience-card audience-card--featured">
+          <div class="audience-card__age">9-10</div>
+          <h3 class="audience-card__title">Pre-Teens</h3>
+          <p class="audience-card__description">
+            Estrutura gramatical introduzida com leveza. Projetos colaborativos, leitura, escrita e conversação em
+            situações reais.
+          </p>
+          <ul class="audience-card__features">
+            <li>2 aulas semanais</li>
+            <li>Atividades digitais Pearson</li>
+            <li>Diagnóstico contínuo</li>
+          </ul>
+        </article>
+        <article class="audience-card">
+          <div class="audience-card__age">3-5</div>
+          <h3 class="audience-card__title">Tots</h3>
+          <p class="audience-card__description">
+            Primeiro contato com inglês através de brincadeiras. Sem pressão, com muito carinho.
+          </p>
+        </article>
+        <article class="audience-card">
+          <div class="audience-card__age">11-14</div>
+          <h3 class="audience-card__title">Teens</h3>
+          <p class="audience-card__description">
+            Preparação para vestibular, intercâmbio e certificações internacionais.
+          </p>
+        </article>
+        <article class="audience-card">
+          <div class="audience-card__age">15+</div>
+          <h3 class="audience-card__title">Adultos</h3>
+          <p class="audience-card__description">
+            Inglês para carreira, viagem e certificações profissionais.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SEÇÃO 4 — METODOLOGIA
+     ============================================================ -->
+  <section id="metodologia" class="methodology">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-header__eyebrow">Como funciona</span>
+        <h2 class="section-header__title">Não é decoreba.<br>É inglês de verdade.</h2>
+        <p class="section-header__subtitle">
+          Seu filho não vai aprender "the book is on the table". Vai usar inglês em situações reais — que é o que de
+          fato faz alguém aprender uma língua.
+        </p>
+      </div>
+      <div class="methodology__grid">
+        <div class="method-card">
+          <div class="method-card__number">01</div>
+          <h3>Diagnóstico inicial</h3>
+          <p>Aula experimental gratuita pra entender o nível atual do seu filho e indicar a turma certa. Sem teste
+            assustador — é uma conversa.</p>
+        </div>
+        <div class="method-card">
+          <div class="method-card__number">02</div>
+          <h3>Material Pearson</h3>
+          <p>Material exclusivo criado para o ecossistema Wizard. Atualizado anualmente, com plataforma
+            digital integrada.</p>
+        </div>
+        <div class="method-card">
+          <div class="method-card__number">03</div>
+          <h3>Professores qualificados</h3>
+          <p>Time formado em Letras, com experiência em ensino de inglês como segunda língua. Treinamento contínuo
+            Pearson.</p>
+        </div>
+        <div class="method-card">
+          <div class="method-card__number">04</div>
+          <h3>Acompanhamento da família</h3>
+          <p>Você recebe relatórios mensais do progresso do seu filho. Reunião de pais sempre que precisar, sem
+            agendamento engessado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SEÇÃO 5 — DEPOIMENTOS
+     ============================================================ -->
+  <section id="depoimentos" class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__eyebrow">Quem já estuda na Wizard</span>
+        <h2 class="section-header__title">Pais que recomendam.<br>Filhos que falam.</h2>
+      </div>
+      <div class="testimonials__grid">
+        <article class="testimonial-card">
+          <div class="testimonial-card__quote-mark" aria-hidden="true">"</div>
+          <blockquote class="testimonial-card__text">
+            Minha filha tinha vergonha de falar inglês na escola. Em 6 meses na Wizard, ela conduziu sozinha uma
+            apresentação inteira em inglês. Foi um divisor de águas.
+          </blockquote>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar" aria-hidden="true">C</div>
+            <div>
+              <strong>Carla M.</strong>
+              <span>Mãe da Lara, 10 anos</span>
+            </div>
+          </footer>
+        </article>
+        <article class="testimonial-card">
+          <div class="testimonial-card__quote-mark" aria-hidden="true">"</div>
+          <blockquote class="testimonial-card__text">
+            Já tinha tentado dois cursos antes. Meu filho não engajava. Aqui ele faz amigos, participa e o
+            material é muito bem feito. Vale cada centavo.
+          </blockquote>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar" aria-hidden="true">R</div>
+            <div>
+              <strong>Roberto S.</strong>
+              <span>Pai do Pedro, 12 anos</span>
+            </div>
+          </footer>
+        </article>
+        <article class="testimonial-card">
+          <div class="testimonial-card__quote-mark" aria-hidden="true">"</div>
+          <blockquote class="testimonial-card__text">
+            O atendimento é o que faz a diferença. Eles conhecem a minha filha pelo nome, sabem do progresso dela. Não é
+            uma fábrica de aulas - é uma escola de verdade.
+          </blockquote>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar" aria-hidden="true">A</div>
+            <div>
+              <strong>Amanda L.</strong>
+              <span>Mãe da Sofia, 8 anos</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+      <p class="testimonials__note">
+        <small>Depoimentos com autorização. Nomes reais, fotos preservadas a pedido das famílias.</small>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SEÇÃO 6 — FORMULÁRIO PRINCIPAL
+     ============================================================ -->
+  <section id="cadastro" class="cta-form">
+    <div class="container">
+      <div class="cta-form__wrapper">
+        <div class="cta-form__content">
+          <span class="section-header__eyebrow cta-form__eyebrow">Aula experimental gratuita</span>
+          <h2 class="cta-form__title">Sem compromisso.<br>Sem cobrança escondida.</h2>
+          <p class="cta-form__description">
+            Preencha o formulário e um consultor entra em contato em até <strong>2 horas úteis</strong> pelo WhatsApp
+            pra agendar a aula experimental do seu filho.
+          </p>
+          <ul class="cta-form__benefits">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              Diagnóstico personalizado de nível
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              Conheça a metodologia ao vivo
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 10l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              Tour pela escola e conversa com professores
+            </li>
+          </ul>
+        </div>
+        <form id="lead-form" class="lead-form" novalidate>
+          <h3 class="lead-form__title">Garanta sua aula gratuita</h3>
+
+          <!-- Honeypot anti-spam (invisível) -->
+          <div class="honeypot" aria-hidden="true">
+            <label for="website">Não preencha este campo</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="lead-form__field">
+            <label for="nome">Seu nome <span class="required">*</span></label>
+            <input type="text" id="nome" name="nome" required minlength="3" placeholder="Como podemos te chamar?">
+          </div>
+
+          <div class="lead-form__field">
+            <label for="telefone">WhatsApp <span class="required">*</span></label>
+            <input type="tel" id="telefone" name="telefone" required placeholder="(92) 99999-9999" maxlength="15">
+          </div>
+
+          <div class="lead-form__field">
+            <label for="email">E-mail <span class="required">*</span></label>
+            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+          </div>
+
+          <div class="lead-form__field">
+            <label for="idade">Idade do estudante <span class="required">*</span></label>
+            <select id="idade" name="idade" required>
+              <option value="">Selecione...</option>
+              <option value="3-5">3 a 5 anos (Tots)</option>
+              <option value="6-8">6 a 8 anos (Kids)</option>
+              <option value="9-10">9 a 10 anos (Pre-Teens)</option>
+              <option value="11-14">11 a 14 anos (Teens)</option>
+              <option value="15+">15 anos ou mais (Adultos)</option>
+              <option value="multiplos">Múltiplos filhos</option>
+            </select>
+          </div>
+
+          <div class="lead-form__field">
+            <label for="quando">Quando pretende começar?</label>
+            <select id="quando" name="quando">
+              <option value="">Selecione...</option>
+              <option value="imediato">Imediatamente</option>
+              <option value="30dias">Próximos 30 dias</option>
+              <option value="90dias">Próximos 90 dias</option>
+              <option value="pesquisando">Apenas pesquisando</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full lead-form__submit">
+            <span class="lead-form__submit-text">Quero minha aula gratuita</span>
+            <span class="lead-form__submit-loading" hidden>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" class="spin">
+                <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="2" stroke-dasharray="40"
+                  stroke-linecap="round" />
+              </svg>
+              Enviando...
+            </span>
+          </button>
+
+          <p class="lead-form__privacy">
+            Seus dados estão seguros. Não compartilhamos com terceiros. <a href="#" target="_blank"
+              rel="noopener">Política de privacidade</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SEÇÃO 7 — ESTRUTURA FÍSICA
+     ============================================================ -->
+  <section class="location">
+    <div class="container">
+      <div class="location__grid">
+        <div class="location__content">
+          <span class="section-header__eyebrow">Onde estamos</span>
+          <h2 class="section-header__title">Estrutura completa<br>no coração de Manaus.</h2>
+          <p class="location__description">
+            Salas projetadas pra aprendizado, equipamento atualizado, ambiente acolhedor. Venha conhecer pessoalmente.
+          </p>
+          <address class="location__address">
+            <strong>Wizard Manaus</strong><br>
+            ENDEREÇO COMPLETO AQUI<br>
+            Manaus, AM<br>
+            <a href="tel:+5592999999999">(92) 98175-6120</a>
+          </address>
+          <div class="location__hours">
+            <strong>Horário de atendimento</strong>
+            <span>Segunda a sexta: 8h às 21h</span>
+            <span>Sábado: 8h às 14h</span>
+          </div>
+        </div>
+        <div class="location__visual">
+          <!-- PLACEHOLDER GALERIA: substituir pelas fotos da escola
+             Recomendado: 4 fotos 600x600px cada, máx 150kb cada -->
+          <div class="location__gallery">
+            <div class="location__photo-placeholder"><span>Foto 1<br>fachada</span></div>
+            <div class="location__photo-placeholder"><span>Foto 2<br>sala</span></div>
+            <div class="location__photo-placeholder"><span>Foto 3<br>recepção</span></div>
+            <div class="location__photo-placeholder"><span>Foto 4<br>biblioteca</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SEÇÃO 8 — FAQ
+     ============================================================ -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-header__eyebrow">Dúvidas frequentes</span>
+        <h2 class="section-header__title">Antes da matrícula,<br>tudo que você quer saber.</h2>
+      </div>
+      <div class="faq__list">
+        <details class="faq-item">
+          <summary>Quanto custa a mensalidade?</summary>
+          <div class="faq-item__content">
+            <p>O valor varia conforme a idade do aluno, carga horária e turma escolhida. Na aula experimental gratuita,
+              o consultor apresenta a tabela completa e te ajuda a escolher a melhor opção pra sua realidade.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Tem matrícula no meio do ano?</summary>
+          <div class="faq-item__content">
+            <p>Sim. Temos turmas abrindo ao longo do ano e adaptamos o material conforme o nível do aluno. Os melhores
+              momentos pra entrar são janeiro/fevereiro e julho, mas aceitamos matrículas em qualquer mês.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Qual a idade mínima pra começar?</summary>
+          <div class="faq-item__content">
+            <p>3 anos. O programa Tots foi desenhado especificamente pra essa fase, com atividades curtas, lúdicas e
+              adaptadas ao tempo de atenção da criança.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>O certificado é reconhecido?</summary>
+          <div class="faq-item__content">
+            <p>Sim. Wizard tem parceria oficial com a Pearson, maior editora educacional do mundo. Ao concluir o curso,
+              o aluno recebe certificado reconhecido internacionalmente.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Posso assistir uma aula antes de matricular?</summary>
+          <div class="faq-item__content">
+            <p>Pode. Inclusive recomendamos. Na aula experimental gratuita, seu filho participa de uma aula real com a
+              turma que ele entraria, e você pode acompanhar.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Quanto tempo dura o curso completo?</summary>
+          <div class="faq-item__content">
+            <p>Depende da idade e do nível inicial. Em média, o aluno alcança nível avançado em 4 a 6 anos. O importante
+              é o ritmo individual — não corremos.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Tem desconto pra mais de um filho?</summary>
+          <div class="faq-item__content">
+            <p>Sim. Oferecemos desconto família. O consultor apresenta as condições durante a aula experimental.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     SEÇÃO 9 — CTA FINAL
+     ============================================================ -->
+  <section class="final-cta">
+    <div class="container">
+      <div class="final-cta__inner">
+        <h2 class="final-cta__title">Sua aula gratuita<br>está esperando.</h2>
+        <p class="final-cta__subtitle">
+          Sem compromisso, sem cobrança. Só você descobrindo se a Wizard é o caminho certo pro seu filho.
+        </p>
+        <a href="#cadastro" class="btn btn--primary btn--large btn--inverse" data-track="final_cta">
+          Quero a aula experimental
+          <svg class="btn__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M4 10h12m0 0l-5-5m5 5l-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="logo-text logo-text--light">WIZARD</span>
+          <span class="logo-mark logo-mark--light">MANAUS</span>
+          <p class="footer__tagline">Inglês que seu filho leva pra vida.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <a href="tel:+5592999999999">(92) 98175-6120</a>
+          <a href="mailto:contato@wizardmanaus.com.br">wizardmarketing967@gmail.com</a>
+        </div>
+        <div class="footer__col">
+          <h4>Endereço</h4>
+          <span>6 escolas pela cidade<br>Manaus, AM</span>
+        </div>
+        <div class="footer__col">
+          <h4>Siga</h4>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 L Y Hatano Ensino de Idiomas Ltda. Todos os direitos reservados.</span>
+        <a href="#" target="_blank" rel="noopener">Política de privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+     WHATSAPP FLUTUANTE
+     ============================================================ -->
+  <a href="https://wa.me/5592981756120?text=Oi!%20Vi%20o%20site%20da%20Wizard%20e%20quero%20saber%20sobre%20a%20aula%20experimental"
+    class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" data-track="whatsapp_float">
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+      <path
+        d="M16 2C8.27 2 2 8.27 2 16c0 2.5.66 4.85 1.81 6.88L2 30l7.32-1.92A13.93 13.93 0 0 0 16 30c7.73 0 14-6.27 14-14S23.73 2 16 2zm0 25.5c-2.18 0-4.21-.59-5.96-1.61l-.43-.25-4.42 1.16 1.18-4.31-.28-.45A11.5 11.5 0 1 1 27.5 16c0 6.35-5.15 11.5-11.5 11.5zm6.31-8.6c-.34-.17-2.02-1-2.34-1.11-.31-.11-.54-.17-.77.17-.23.34-.88 1.11-1.08 1.34-.2.23-.4.26-.74.09-.34-.17-1.43-.53-2.73-1.69-1.01-.9-1.69-2.01-1.89-2.35-.2-.34-.02-.52.15-.69.15-.15.34-.4.51-.6.17-.2.23-.34.34-.57.11-.23.06-.43-.03-.6-.09-.17-.77-1.86-1.06-2.55-.28-.67-.56-.58-.77-.59-.2-.01-.43-.01-.66-.01-.23 0-.6.09-.91.43-.31.34-1.2 1.17-1.2 2.86 0 1.69 1.23 3.32 1.4 3.55.17.23 2.42 3.7 5.86 5.18.82.35 1.46.56 1.96.72.82.26 1.57.22 2.16.13.66-.1 2.02-.83 2.31-1.63.29-.8.29-1.49.2-1.63-.09-.14-.31-.23-.65-.4z" />
+    </svg>
+    <span class="whatsapp-float__pulse" aria-hidden="true"></span>
+  </a>
+
+  <!-- ============================================================
+     COOKIE CONSENT (LGPD)
+     ============================================================ -->
+  <div id="cookie-consent" class="cookie-consent" hidden>
+    <div class="cookie-consent__inner">
+      <p>Usamos cookies pra melhorar sua experiência. Ao continuar navegando, você concorda com nossa <a href="#"
+          target="_blank" rel="noopener">Política de Privacidade</a>.</p>
+      <button id="cookie-accept" class="btn btn--primary btn--small">Entendi</button>
+    </div>
+  </div>
+
+  <!-- JS principal -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
